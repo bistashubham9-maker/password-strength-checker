@@ -1,0 +1,123 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d1a;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: #111a2e;
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    border-radius: 18px;
+    border: 1px solid #263653;
+    box-shadow: 0 0 35px rgba(0, 150, 255, 0.12);
+}
+
+h1 {
+    text-align: center;
+    font-size: 26px;
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.container > p {
+    text-align: center;
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+.password-box {
+    display: flex;
+    background: #080d1a;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.password-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 15px;
+}
+
+.password-box button {
+    padding: 0 15px;
+    background: #1e293b;
+    color: #38bdf8;
+    border: none;
+    cursor: pointer;
+}
+
+.strength-meter {
+    height: 8px;
+    background: #263449;
+    border-radius: 10px;
+    margin-top: 22px;
+    overflow: hidden;
+}
+
+#strength-bar {
+    height: 100%;
+    width: 0%;
+    background: #ef4444;
+    transition: width 0.3s ease;
+}
+
+#strength-text {
+    margin: 15px 0 25px;
+    font-size: 16px;
+    color: #38bdf8;
+}
+
+.requirements {
+    background: #0b1425;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.requirements h3 {
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.requirements p {
+    color: #94a3b8;
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+#generatePassword {
+    width: 100%;
+    padding: 14px;
+    background: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#generatePassword:hover {
+    background: #0369a1;
+}
