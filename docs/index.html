@@ -4,52 +4,171 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Password Strength Checker</title>
+
+    <meta name="description"
+        content="Check password strength and generate secure passwords locally.">
+
+    <title>Password Strength Checker 2.0</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <div class="container">
+    <main class="container">
 
-        <h1>Password Strength Checker</h1>
+        <header class="header">
+            <div class="logo">🔐</div>
+            <h1>Password Strength Checker</h1>
+            <p>Advanced Password Security Analyzer</p>
+            <span class="version">VERSION 2.0</span>
+        </header>
 
-        <p>Check how secure your password is</p>
+        <!-- PASSWORD CHECKER -->
 
-        <div class="password-box">
+        <section class="card">
+
+            <h2>Check Your Password</h2>
+            <p class="description">
+                Analyze your password security in real time.
+            </p>
+
+            <div class="password-box">
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter a test password"
+                    autocomplete="off"
+                    spellcheck="false"
+                >
+
+                <button type="button" id="togglePassword">
+                    Show
+                </button>
+
+            </div>
+
+            <div class="strength-meter">
+                <div id="strength-bar"></div>
+            </div>
+
+            <div class="strength-info">
+                <span id="strength-text">Not checked</span>
+                <span id="score-text">0/5</span>
+            </div>
+
+            <div class="requirements">
+
+                <h3>Security Requirements</h3>
+
+                <p id="length">✗ At least 12 characters</p>
+                <p id="uppercase">✗ One uppercase letter</p>
+                <p id="lowercase">✗ One lowercase letter</p>
+                <p id="number">✗ One number</p>
+                <p id="special">✗ One special character</p>
+
+            </div>
+
+            <div class="analysis">
+                <h3>Advanced Analysis</h3>
+                <ul id="analysis-list">
+                    <li>Enter a password to begin analysis.</li>
+                </ul>
+            </div>
+
+            <div class="suggestions">
+                <h3>Security Suggestions</h3>
+                <ul id="suggestions-list">
+                    <li>Your suggestions will appear here.</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <!-- PASSWORD GENERATOR -->
+
+        <section class="card generator">
+
+            <h2>Secure Password Generator</h2>
+
+            <p class="description">
+                Generate a random password using your selected options.
+            </p>
+
+            <label for="passwordLength">
+                Password Length:
+                <strong id="lengthValue">16</strong>
+            </label>
 
             <input
-                type="password"
-                id="password"
-                placeholder="Enter your password"
+                type="range"
+                id="passwordLength"
+                min="8"
+                max="64"
+                value="16"
             >
 
-            <button id="togglePassword">Show</button>
+            <div class="options">
 
-        </div>
+                <label>
+                    <input type="checkbox" id="genUpper" checked>
+                    Uppercase
+                </label>
 
-        <div class="strength-meter">
-            <div id="strength-bar"></div>
-        </div>
+                <label>
+                    <input type="checkbox" id="genLower" checked>
+                    Lowercase
+                </label>
 
-        <h3 id="strength-text">Password Strength: Not checked</h3>
+                <label>
+                    <input type="checkbox" id="genNumbers" checked>
+                    Numbers
+                </label>
 
-        <div class="requirements">
+                <label>
+                    <input type="checkbox" id="genSymbols" checked>
+                    Symbols
+                </label>
 
-            <h3>Password Requirements</h3>
+            </div>
 
-            <p id="length">✗ At least 12 characters</p>
-            <p id="uppercase">✗ One uppercase letter</p>
-            <p id="lowercase">✗ One lowercase letter</p>
-            <p id="number">✗ One number</p>
-            <p id="special">✗ One special character</p>
+            <button type="button" id="generatePassword" class="primary-btn">
+                Generate Secure Password
+            </button>
 
-        </div>
+            <div class="password-box generated-box">
 
-        <button id="generatePassword">Generate Password</button>
+                <input
+                    type="password"
+                    id="generatedPassword"
+                    placeholder="Your generated password"
+                    readonly
+                >
 
-    </div>
+                <button type="button" id="toggleGenerated">
+                    Show
+                </button>
+
+            </div>
+
+            <button type="button" id="copyPassword" class="secondary-btn">
+                Copy Password
+            </button>
+
+            <p id="generator-message" class="message" aria-live="polite"></p>
+
+        </section>
+
+        <footer>
+            <p>Built with HTML, CSS and JavaScript.</p>
+            <p class="privacy">
+                🔒 Passwords are analyzed locally in your browser.
+                They are not uploaded or stored by this website.
+            </p>
+        </footer>
+
+    </main>
 
     <script src="script.js"></script>
 
