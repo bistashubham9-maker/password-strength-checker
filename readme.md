@@ -1,35 +1,52 @@
 
-# Password Strength Checker
 
-A beginner-friendly Python project that checks password strength.
+# 🔐 Password Strength Checker 2.0
+
+An educational cybersecurity project built using Python, HTML, CSS and JavaScript.
 
 ## Features
-- Checks password length
-- Detects uppercase and lowercase letters
-- Checks numbers and special characters
-- Identifies some common weak passwords
-- Provides suggestions to improve passwords
-- Hides password input in the terminal
 
-## Technologies Used
+- Real-time password strength analysis
+- Common password detection
+- Repeated character detection
+- Sequential pattern detection
+- Personalized security suggestions
+- Cryptographically secure password generator
+- Custom password length
+- Copy and show/hide functionality
+- Responsive dark cybersecurity interface
+
+## Technologies
+
 - Python 3
-- Git
-- GitHub
+- HTML5
+- CSS3
+- JavaScript
+- Web Crypto API
+- Git and GitHub
 
-## How to Run
+## Run Locally
 
-1. Clone this repository.
+1. Clone this repository:
+
+   git clone YOUR_REPOSITORY_URL
+
 2. Open the project folder.
-3. Run:
 
-```bash
-python main.py
-```
+3. Open docs/index.html in your browser.
 
-## Security Note
-Passwords are not stored by this program.
-This is an educational project, not a complete
-password security auditing solution.
+## Live Demo
 
-## Author
-shubham
+YOUR_GITHUB_PAGES_URL
+
+## Privacy
+
+Password analysis happens locally in the browser.
+The website does not upload or store entered passwords.
+
+## Disclaimer
+
+This is an educational password security project.
+Its strength assessment is a basic heuristic and
+does not guarantee password security.
+
