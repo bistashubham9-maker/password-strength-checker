@@ -37,7 +37,7 @@ An educational cybersecurity project built using Python, HTML, CSS and JavaScrip
 
 ## Live Demo
 
-YOUR_GITHUB_PAGES_URL
+https://bistashubham9-maker.github.io/password-strength-checker/
 
 ## Privacy
 
